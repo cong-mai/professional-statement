@@ -1,1 +1,2 @@
 # professional-statement
+I am a motivated cybersecurity professional with strengths in programming, time management, and IT support experience. I value protecting organizations and people and ensuring equitable access to safe technology. I am particularly interested in learning new security tools and utilizing them to protect sensitive information from hackers, thereby helping organizations enhance their overall security posture.
